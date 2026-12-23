@@ -1,0 +1,40 @@
+{
+  "Windows": [
+    {
+      "key": "installer",
+      "file": "win-x64.msi"
+    },
+    {
+      "key": "portable",
+      "file": "win-x64-portable.zip"
+    }
+  ],
+  "macOS": [
+    {
+      "label": "Apple silicon",
+      "file": "osx-arm64.dmg"
+    },
+    {
+      "label": "Intel",
+      "file": "osx-x64.dmg"
+    }
+  ],
+  "Linux": [
+    {
+      "label": "Debian / Ubuntu x64",
+      "file": "linux-x64.deb"
+    },
+    {
+      "label": "Fedora x64",
+      "file": "linux-x64.rpm"
+    },
+    {
+      "label": "AppImage x64",
+      "file": "linux-x64.AppImage"
+    },
+    {
+      "label": "Flatpak x64",
+      "file": "linux-x64.flatpak"
+    }
+  ]
+}

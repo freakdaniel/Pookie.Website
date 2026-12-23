@@ -1,0 +1,26 @@
+Pookie — https://github.com/freakdaniel/Pookie
+Logo, app icon and screenshots — Richard Habitzreuter and Daniel Freak
+BSD 3-Clause (Pookie.txt). Artwork visible in screenshots belongs to its respective owners.
+
+Phosphor Icons — https://github.com/phosphor-icons/core
+Copyright 2023 Phosphor Icons, MIT (MIT.txt).
+
+Google Sans — Google Sans Project Authors, SIL OFL 1.1 (OFL-1.1.txt).
+Subset for Latin and Cyrillic, converted to WOFF2.
+
+GitHub mark from Simple Icons 16.0.0, CC0 — https://simpleicons.org
+GitHub and SoundCloud trademarks belong to their respective owners.
+
+3D Stickle icons by Icons8 — https://icons8.com/icons/3d-stickle
+Original 100×100 PNGs under the Icons8 license (https://icons8.com/license).
+These assets are not covered by the website's BSD license. See icons8.json for the tab icon sources.
+The history and library illustrations are Pookie’s original Stickle pixel-clock.png and star.png.
+
+Platform logos from Simple Icons 11.15.0, CC0 — https://simpleicons.org
+Language flags from flag-icons via Pookie, MIT (MIT.txt) — https://github.com/lipis/flag-icons
+Cover images are original generated illustrations for the feature tour.
+The mix projection, search indicator, library stacks and navigation effects
+are adapted from Pookie (Pookie.txt).
+
+React, React DOM and Scheduler — Meta Platforms, Inc. and affiliates, MIT (React.txt).
+Tailwind CSS — Tailwind Labs, Inc., MIT (Tailwind.txt).

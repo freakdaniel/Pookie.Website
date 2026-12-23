@@ -1,0 +1,58 @@
+{
+  "home": "Start",
+  "features": "Funktionen",
+  "download": "Download",
+  "navigation": "Navigation",
+  "language": "Sprache wählen",
+  "auto": "Automatisch",
+  "hero": "Ein unabhängiger SoundCloud-Client",
+  "platforms": "für Windows, macOS und Linux",
+  "get": "Pookie laden",
+  "preview": "Pookie-Startseite mit persönlichen Mixen, Likes und Verlauf",
+  "os": "Betriebssystem",
+  "version": "Version",
+  "included": ".NET enthalten",
+  "installer": "Installer x64",
+  "portable": "Portable Version x64",
+  "releases": "Alle Versionen auf GitHub",
+  "disclaimer": "Pookie ist ein unabhängiges Projekt ohne Verbindung zu SoundCloud.",
+  "issue": "Fehler melden",
+  "art": "Grafiken von Icons8",
+  "licenses": "Lizenzen",
+  "question": "Wie gefällt dir das neue Cover?",
+  "likes": "Ich mag das",
+  "history": "Verlauf",
+  "tracks": "Tracks",
+  "scenes": {
+    "mixes": {
+      "label": "Mixe",
+      "title": "Feed und Mixe",
+      "description": "Hör die neuesten Tracks der Künstler, denen du folgst, und entdecke neue Musik in deinen persönlichen Mixen."
+    },
+    "synced": {
+      "label": "Songtexte",
+      "title": "Songtexte im Player",
+      "description": "Sing mit! Wenn ein synchronisierter Songtext verfügbar ist, hebt Pookie die aktuelle Zeile hervor."
+    },
+    "lyrics": {
+      "label": "Suche",
+      "title": "Songtextsuche",
+      "description": "Nur eine Zeile im Kopf? Gib sie ein und Pookie sucht den Track über lrc.red."
+    },
+    "library": {
+      "label": "Bibliothek",
+      "title": "Deine Bibliothek",
+      "description": "Speichere Lieblingstracks, sieh dir deinen Verlauf an und ändere die Cover deiner Playlists."
+    },
+    "chat": {
+      "label": "Chats",
+      "title": "Mehr im Chat",
+      "description": "Sende anderen Pookie-Nutzern Fotos, Videos und Sprachnachrichten. Antworte direkt oder reagiere mit Emojis."
+    },
+    "keys": {
+      "label": "Steuerung",
+      "title": "Medientasten",
+      "description": "Pausiere die Musik oder wechsle den Track mit der Tastatur, auch wenn Pookie minimiert ist."
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "home": "Início",
+  "features": "Funções",
+  "download": "Transferir",
+  "navigation": "Navegação",
+  "language": "Escolher idioma",
+  "auto": "Automático",
+  "hero": "Um cliente independente do SoundCloud",
+  "platforms": "para Windows, macOS e Linux",
+  "get": "Transferir Pookie",
+  "preview": "Ecrã inicial do Pookie com misturas pessoais, favoritos e histórico",
+  "os": "Sistema operativo",
+  "version": "Versão",
+  "included": ".NET incluído",
+  "installer": "Instalador x64",
+  "portable": "Versão portátil x64",
+  "releases": "Todas as versões no GitHub",
+  "disclaimer": "O Pookie é um projeto independente sem ligação ao SoundCloud.",
+  "issue": "Comunicar um erro",
+  "art": "Ilustrações da Icons8",
+  "licenses": "Licenças",
+  "question": "Gostas da nova capa?",
+  "likes": "Gosto deste",
+  "history": "Histórico",
+  "tracks": "faixas",
+  "scenes": {
+    "mixes": {
+      "label": "Misturas",
+      "title": "Feed e misturas",
+      "description": "Ouve as novidades dos artistas que segues e descobre música nas tuas misturas personalizadas."
+    },
+    "synced": {
+      "label": "Letras",
+      "title": "Letras no leitor",
+      "description": "Canta as tuas músicas favoritas. Quando a letra está sincronizada, o Pookie destaca o verso atual."
+    },
+    "lyrics": {
+      "label": "Pesquisar",
+      "title": "Pesquisa por letra",
+      "description": "Só te lembras de um verso? Escreve-o e o Pookie procura a música com o lrc.red."
+    },
+    "library": {
+      "label": "Biblioteca",
+      "title": "A tua biblioteca",
+      "description": "Guarda as tuas músicas favoritas, consulta o histórico e muda as capas das listas de reprodução."
+    },
+    "chat": {
+      "label": "Conversas",
+      "title": "Mais nas conversas",
+      "description": "Envia fotos, vídeos e mensagens de voz a outros utilizadores do Pookie. Responde a mensagens e reage com emojis."
+    },
+    "keys": {
+      "label": "Controlos",
+      "title": "Teclas multimédia",
+      "description": "Põe a música em pausa ou muda de faixa com o teclado, mesmo com o Pookie minimizado."
+    }
+  }
+}

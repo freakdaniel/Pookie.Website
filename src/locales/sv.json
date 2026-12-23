@@ -1,0 +1,58 @@
+{
+  "home": "Hem",
+  "features": "Funktioner",
+  "download": "Hämta",
+  "navigation": "Navigering",
+  "language": "Välj språk",
+  "auto": "Automatiskt",
+  "hero": "En oberoende SoundCloud-klient",
+  "platforms": "för Windows, macOS och Linux",
+  "get": "Hämta Pookie",
+  "preview": "Pookies startsida med personliga mixar, favoriter och historik",
+  "os": "Operativsystem",
+  "version": "Version",
+  "included": ".NET ingår",
+  "installer": "Installationsprogram x64",
+  "portable": "Portabel version x64",
+  "releases": "Alla versioner på GitHub",
+  "disclaimer": "Pookie är ett oberoende projekt utan koppling till SoundCloud.",
+  "issue": "Rapportera ett fel",
+  "art": "Illustrationer av Icons8",
+  "licenses": "Licenser",
+  "question": "Gillar du det nya omslaget?",
+  "likes": "Jag gillar detta",
+  "history": "Historik",
+  "tracks": "spår",
+  "scenes": {
+    "mixes": {
+      "label": "Mixar",
+      "title": "Flöde och mixar",
+      "description": "Lyssna på det senaste från artister du följer och upptäck ny musik i dina personliga mixar."
+    },
+    "synced": {
+      "label": "Låttexter",
+      "title": "Låttexter i spelaren",
+      "description": "Sjung med i dina favoritlåtar. När det finns en synkroniserad låttext markerar Pookie den aktuella raden."
+    },
+    "lyrics": {
+      "label": "Sök",
+      "title": "Sök med låttext",
+      "description": "Minns du bara en rad? Skriv in den så söker Pookie efter låten med lrc.red."
+    },
+    "library": {
+      "label": "Bibliotek",
+      "title": "Ditt bibliotek",
+      "description": "Spara dina favoritlåtar, se vad du lyssnat på och byt omslag på dina spellistor."
+    },
+    "chat": {
+      "label": "Chattar",
+      "title": "Utökade chattar",
+      "description": "Skicka bilder, videor och röstmeddelanden till andra Pookie-användare. Svara på meddelanden och reagera med emojier."
+    },
+    "keys": {
+      "label": "Styrning",
+      "title": "Medieknappar",
+      "description": "Pausa eller byt låt med tangentbordet även när Pookie är minimerat."
+    }
+  }
+}

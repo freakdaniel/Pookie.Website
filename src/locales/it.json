@@ -1,0 +1,58 @@
+{
+  "home": "Home",
+  "features": "Funzioni",
+  "download": "Scarica",
+  "navigation": "Navigazione",
+  "language": "Scegli la lingua",
+  "auto": "Automatico",
+  "hero": "Un client indipendente per SoundCloud",
+  "platforms": "su Windows, macOS e Linux",
+  "get": "Scarica Pookie",
+  "preview": "Home di Pookie con mix personali, preferiti e cronologia",
+  "os": "Sistema operativo",
+  "version": "Versione",
+  "included": ".NET incluso",
+  "installer": "Programma di installazione x64",
+  "portable": "Versione portatile x64",
+  "releases": "Tutte le versioni su GitHub",
+  "disclaimer": "Pookie è un progetto indipendente non affiliato a SoundCloud.",
+  "issue": "Segnala un problema",
+  "art": "Illustrazioni di Icons8",
+  "licenses": "Licenze",
+  "question": "Ti piace la nuova copertina?",
+  "likes": "Mi piace questo",
+  "history": "Cronologia",
+  "tracks": "brani",
+  "scenes": {
+    "mixes": {
+      "label": "Mix",
+      "title": "Feed e mix",
+      "description": "Ascolta le novità degli artisti che segui e scopri nuova musica nei tuoi mix personalizzati."
+    },
+    "synced": {
+      "label": "Testi",
+      "title": "Testi nel lettore",
+      "description": "Canta le tue canzoni preferite. Se il testo è sincronizzato, Pookie evidenzia la riga corrente."
+    },
+    "lyrics": {
+      "label": "Cerca",
+      "title": "Cerca per testo",
+      "description": "Ricordi solo una frase? Scrivila e Pookie cercherà il brano con lrc.red."
+    },
+    "library": {
+      "label": "Libreria",
+      "title": "La tua libreria",
+      "description": "Salva i brani preferiti, consulta la cronologia e cambia le copertine delle playlist."
+    },
+    "chat": {
+      "label": "Chat",
+      "title": "Chat avanzate",
+      "description": "Invia foto, video e messaggi vocali agli altri utenti di Pookie. Rispondi ai messaggi o reagisci con le emoji."
+    },
+    "keys": {
+      "label": "Comandi",
+      "title": "Tasti multimediali",
+      "description": "Metti in pausa o cambia brano dalla tastiera anche quando Pookie è ridotto a icona."
+    }
+  }
+}

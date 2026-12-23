@@ -1,0 +1,58 @@
+{
+  "home": "Home",
+  "features": "Functies",
+  "download": "Download",
+  "navigation": "Navigatie",
+  "language": "Taal kiezen",
+  "auto": "Automatisch",
+  "hero": "Een onafhankelijke SoundCloud-client",
+  "platforms": "voor Windows, macOS en Linux",
+  "get": "Download Pookie",
+  "preview": "Beginscherm van Pookie met persoonlijke mixes, favorieten en geschiedenis",
+  "os": "Besturingssysteem",
+  "version": "Versie",
+  "included": "Inclusief .NET",
+  "installer": "Installatieprogramma x64",
+  "portable": "Draagbare versie x64",
+  "releases": "Alle versies op GitHub",
+  "disclaimer": "Pookie is een onafhankelijk project en is niet verbonden aan SoundCloud.",
+  "issue": "Probleem melden",
+  "art": "Illustraties van Icons8",
+  "licenses": "Licenties",
+  "question": "Wat vind je van de nieuwe hoes?",
+  "likes": "Ik hou van dit",
+  "history": "Geschiedenis",
+  "tracks": "tracks",
+  "scenes": {
+    "mixes": {
+      "label": "Mixes",
+      "title": "Feed en mixes",
+      "description": "Luister naar nieuwe tracks van artiesten die je volgt en ontdek meer muziek in je persoonlijke mixes."
+    },
+    "synced": {
+      "label": "Songtekst",
+      "title": "Songtekst in de speler",
+      "description": "Zing mee met je favoriete nummers. Als er een gesynchroniseerde tekst is, licht Pookie de huidige regel uit."
+    },
+    "lyrics": {
+      "label": "Zoeken",
+      "title": "Zoek op songtekst",
+      "description": "Weet je nog maar één regel? Typ die in en Pookie zoekt het nummer via lrc.red."
+    },
+    "library": {
+      "label": "Bibliotheek",
+      "title": "Je bibliotheek",
+      "description": "Bewaar je favoriete tracks, bekijk je luistergeschiedenis en verander de hoezen van je afspeellijsten."
+    },
+    "chat": {
+      "label": "Chats",
+      "title": "Meer in je chats",
+      "description": "Stuur foto’s, video’s en spraakberichten naar andere Pookie-gebruikers. Beantwoord berichten en reageer met emoji’s."
+    },
+    "keys": {
+      "label": "Bediening",
+      "title": "Mediatoetsen",
+      "description": "Pauzeer of wissel van nummer met je toetsenbord, ook als Pookie is geminimaliseerd."
+    }
+  }
+}

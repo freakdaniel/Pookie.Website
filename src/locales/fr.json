@@ -1,0 +1,58 @@
+{
+  "home": "Accueil",
+  "features": "Fonctions",
+  "download": "Télécharger",
+  "navigation": "Navigation",
+  "language": "Choisir la langue",
+  "auto": "Automatique",
+  "hero": "Un client SoundCloud indépendant",
+  "platforms": "pour Windows, macOS et Linux",
+  "get": "Télécharger Pookie",
+  "preview": "Accueil de Pookie avec vos mix, vos favoris et votre historique",
+  "os": "Système d’exploitation",
+  "version": "Version",
+  "included": ".NET inclus",
+  "installer": "Programme d’installation x64",
+  "portable": "Version portable x64",
+  "releases": "Toutes les versions sur GitHub",
+  "disclaimer": "Pookie est un projet indépendant sans affiliation avec SoundCloud.",
+  "issue": "Signaler un problème",
+  "art": "Illustrations par Icons8",
+  "licenses": "Licences",
+  "question": "Tu aimes la nouvelle pochette ?",
+  "likes": "J'aime ça",
+  "history": "Historique",
+  "tracks": "titres",
+  "scenes": {
+    "mixes": {
+      "label": "Mix",
+      "title": "Fil et mix",
+      "description": "Suivez les sorties de vos artistes préférés et découvrez de nouveaux talents dans vos mix personnalisés."
+    },
+    "synced": {
+      "label": "Paroles",
+      "title": "Paroles dans le lecteur",
+      "description": "Chantez en musique. Quand les paroles sont synchronisées, Pookie met en évidence la ligne en cours."
+    },
+    "lyrics": {
+      "label": "Recherche",
+      "title": "Recherche par paroles",
+      "description": "Il ne vous reste qu’une phrase en tête ? Saisissez-la et Pookie retrouvera le morceau avec lrc.red."
+    },
+    "library": {
+      "label": "Bibliothèque",
+      "title": "Votre bibliothèque",
+      "description": "Gardez vos titres préférés, retrouvez votre historique et changez les pochettes de vos playlists."
+    },
+    "chat": {
+      "label": "Discussions",
+      "title": "Discussions enrichies",
+      "description": "Envoyez des photos, des vidéos et des messages vocaux aux autres utilisateurs de Pookie. Répondez ou réagissez avec des emojis."
+    },
+    "keys": {
+      "label": "Commandes",
+      "title": "Touches multimédias",
+      "description": "Mettez en pause ou changez de morceau au clavier, même quand Pookie est réduit."
+    }
+  }
+}

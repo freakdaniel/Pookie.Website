@@ -1,0 +1,49 @@
+{
+  "tokens": {
+    "iconColor": "--foreground",
+    "accent": "--primary",
+    "radius": "--radius"
+  },
+  "version": 2,
+  "icons": {
+    "pack": "3d-stickle",
+    "sizes": [
+      100
+    ],
+    "color": "original",
+    "items": {
+      "mixes": {
+        "id": "F6leEn8PsOvm",
+        "commonName": "headphones"
+      },
+      "comments": {
+        "id": "jxTollM8Na0r",
+        "commonName": "comments"
+      },
+      "synced": {
+        "id": "eHDNqCYJQ7GZ",
+        "commonName": "music-player"
+      },
+      "favorites": {
+        "source": "Pookie/src/Pookie.App/Assets/Stickle/star.png",
+        "commonName": "star"
+      },
+      "lyrics": {
+        "id": "si97Y20Dacut",
+        "commonName": "search-folder"
+      },
+      "library": {
+        "id": "sCH20gl6oa08",
+        "commonName": "like"
+      },
+      "chat": {
+        "id": "ZXLrQei6IbJj",
+        "commonName": "speech-bubble"
+      },
+      "keys": {
+        "id": "j4uzVhRUxYA5",
+        "commonName": "keyboard--v2"
+      }
+    }
+  }
+}

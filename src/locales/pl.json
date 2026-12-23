@@ -1,0 +1,58 @@
+{
+  "home": "Start",
+  "features": "Funkcje",
+  "download": "Pobierz",
+  "navigation": "Nawigacja",
+  "language": "Wybierz język",
+  "auto": "Automatycznie",
+  "hero": "Niezależny klient SoundCloud",
+  "platforms": "na Windows, macOS i Linux",
+  "get": "Pobierz Pookie",
+  "preview": "Strona główna Pookie z miksami, ulubionymi i historią",
+  "os": "System operacyjny",
+  "version": "Wersja",
+  "included": ".NET w zestawie",
+  "installer": "Instalator x64",
+  "portable": "Wersja przenośna x64",
+  "releases": "Wszystkie wersje na GitHubie",
+  "disclaimer": "Pookie to niezależny projekt niezwiązany z SoundCloud.",
+  "issue": "Zgłoś błąd",
+  "art": "Ilustracje Icons8",
+  "licenses": "Licencje",
+  "question": "Co sądzisz o nowej okładce?",
+  "likes": "Lubię to",
+  "history": "Historia",
+  "tracks": "utworów",
+  "scenes": {
+    "mixes": {
+      "label": "Miksy",
+      "title": "Nowości i miksy",
+      "description": "Słuchaj nowości od obserwowanych artystów i odkrywaj muzykę w miksach dobranych dla Ciebie."
+    },
+    "synced": {
+      "label": "Teksty",
+      "title": "Teksty w odtwarzaczu",
+      "description": "Śpiewaj ulubione utwory. Gdy dostępny jest zsynchronizowany tekst, Pookie podświetla bieżący wers."
+    },
+    "lyrics": {
+      "label": "Szukaj",
+      "title": "Szukaj po tekście",
+      "description": "Pamiętasz tylko jeden wers? Wpisz go, a Pookie wyszuka utwór za pomocą lrc.red."
+    },
+    "library": {
+      "label": "Biblioteka",
+      "title": "Twoja biblioteka",
+      "description": "Zapisuj ulubione utwory, wracaj do historii słuchania i zmieniaj okładki playlist."
+    },
+    "chat": {
+      "label": "Czaty",
+      "title": "Rozbudowane czaty",
+      "description": "Wysyłaj zdjęcia, filmy i wiadomości głosowe do innych osób w Pookie. Odpowiadaj na wiadomości i reaguj emoji."
+    },
+    "keys": {
+      "label": "Sterowanie",
+      "title": "Klawisze multimedialne",
+      "description": "Wstrzymuj muzykę i zmieniaj utwory z klawiatury, nawet gdy okno Pookie jest zminimalizowane."
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "home": "Home",
+  "features": "Features",
+  "download": "Download",
+  "navigation": "Main navigation",
+  "language": "Choose language",
+  "auto": "Auto",
+  "hero": "An independent SoundCloud client",
+  "platforms": "for Windows, macOS and Linux",
+  "get": "Download Pookie",
+  "preview": "Pookie home screen with personal mixes, likes and listening history",
+  "os": "Operating system",
+  "version": "Version",
+  "included": ".NET included",
+  "installer": "Installer x64",
+  "portable": "Portable x64",
+  "releases": "All releases on GitHub",
+  "disclaimer": "Pookie is independent and unaffiliated with SoundCloud.",
+  "issue": "Report an issue",
+  "art": "Art by Icons8",
+  "licenses": "Licenses",
+  "question": "What do you think of the new cover?",
+  "likes": "I like this",
+  "history": "History",
+  "tracks": "tracks",
+  "scenes": {
+    "mixes": {
+      "label": "Mixes",
+      "title": "Feed and mixes",
+      "description": "Catch new releases from artists you follow and discover more in your personal mixes."
+    },
+    "synced": {
+      "label": "Lyrics",
+      "title": "Lyrics in the player",
+      "description": "Sing along to your favorites. When synced lyrics are available, Pookie highlights the current line."
+    },
+    "lyrics": {
+      "label": "Search",
+      "title": "Lyric search",
+      "description": "Only remember a line from a song? Type it in and Pookie will look up the track with lrc.red."
+    },
+    "library": {
+      "label": "Library",
+      "title": "Your library",
+      "description": "Save your favorites, revisit your listening history and change your playlist covers."
+    },
+    "chat": {
+      "label": "Chats",
+      "title": "Enhanced chats",
+      "description": "Send photos, videos and voice messages to other Pookie users. Reply to specific messages and react with emoji."
+    },
+    "keys": {
+      "label": "Controls",
+      "title": "Media keys",
+      "description": "Pause or skip tracks from your keyboard, even when Pookie is minimized."
+    }
+  }
+}

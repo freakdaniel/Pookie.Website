@@ -1,0 +1,195 @@
+@import "tailwindcss" source(".");
+@import "./film.css";
+
+@font-face {
+  font-family: "Google Sans";
+  src: url("/google-sans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Google Sans", sans-serif;
+  --color-background: #121214;
+  --color-foreground: #f7f7f8;
+  --color-card: #202023;
+  --color-secondary: #303034;
+  --color-selected: #3a3a3f;
+  --color-muted: #bebcc1;
+  --color-primary: #ff6332;
+  --shadow-control: inset 1px 1px 1px rgb(255 255 255 / 7%), 0 2px 6px rgb(0 0 0 / 24%);
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    @apply bg-background font-sans font-[450] text-foreground antialiased motion-safe:scroll-smooth;
+  }
+  #download, main :focus-visible, footer :focus-visible { scroll-margin-top: var(--anchor-inset); }
+  h2 {
+    @apply text-[clamp(min(32px,8.8vw),4vw,48px)] leading-[1.15] font-bold tracking-tight;
+  }
+  a, button {
+    @apply cursor-pointer motion-safe:transition-colors;
+  }
+  :focus-visible { outline: 3px solid #ff996c; outline-offset: 3px; }
+  footer a { @apply py-3 hover:text-foreground hover:underline; }
+}
+
+@layer components {
+  .pill {
+    @apply flex items-center rounded-[9999px] border border-white/10 bg-card shadow-control;
+  }
+  .segment {
+    @apply flex h-[42px] items-center justify-center gap-2 rounded-[9999px] text-sm font-medium text-muted
+      hover:bg-secondary hover:text-foreground;
+  }
+  .segment:is([aria-current], [aria-pressed=true], [aria-selected=true]) {
+    @apply bg-transparent text-foreground;
+  }
+  .segmented { position: relative; isolation: isolate; }
+  .selection-pill {
+    position: absolute;
+    inset: 4px auto 4px 0;
+    z-index: -1;
+    width: 0;
+    pointer-events: none;
+    border-radius: 9999px;
+    background: var(--color-selected);
+  }
+  .action {
+    @apply inline-flex h-14 items-center justify-center gap-3 rounded-[9999px] px-7 text-lg font-semibold
+      tracking-[-.015em] motion-safe:transition motion-safe:active:scale-[.97]
+      max-[700px]:h-12 max-[700px]:gap-2 max-[700px]:px-5 max-[700px]:text-base
+      max-[405px]:px-4 max-[365px]:px-3 max-[365px]:text-sm;
+  }
+  .preview::before {
+    content: "";
+    position: absolute;
+    inset: -50% -24% 0;
+    z-index: -1;
+    background: radial-gradient(ellipse 52% 50% at 50% 56%, rgb(255 88 34 / 30%), transparent);
+    mask-image: linear-gradient(transparent, black 30% 80%, transparent);
+  }
+  @media (max-width: 700px) {
+    .preview::before { inset: -70% -40% 4%; }
+  }
+}
+
+/* ShellHeader samples the page behind three separate glass surfaces.
+   The top fade follows ContentEdgeFade's 85% smoothstep profile. */
+:root { --anchor-inset: 96px; --pookie-ease: cubic-bezier(.2, 0, 0, 1); }
+.shell-header::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: 96px;
+  pointer-events: none;
+  background: linear-gradient(#121214d9, #121214b7 25%, #1212146c 50%, #12121422 75%, transparent);
+}
+.shell-header .glass {
+  border: none;
+  background: rgb(34 34 39 / 79%);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  box-shadow: inset 0 0 0 1px #ffffff12, inset 1px 2px 3px -1px #ffffff21,
+    inset -1px -1px 2px #ffffff08, 0 2px 6px #0004;
+}
+.shell-header nav .segment { color: #ffffffc4; background: transparent; white-space: nowrap; }
+.shell-header nav .segment [aria-hidden] { color: #c8c8cc; }
+@media (hover: hover) and (pointer: fine) {
+  .shell-header nav .segment:not([aria-current]):hover { background: #ffffff14; color: #ffffffe4; }
+  .shell-header nav .segment:hover [aria-hidden] { color: #e6e6ea; }
+  .shell-header #language:hover, .shell-header #brand:hover { background: rgb(49 49 55 / 85%); }
+}
+.shell-header nav .selection-pill { background: rgb(255 255 255 / 12%); }
+.shell-header nav .segment[aria-current] { color: white; }
+.shell-header nav .segment:not([aria-current]):is(:focus-visible, :active) {
+  background: rgb(255 255 255 / 12%);
+  color: white;
+}
+.shell-header nav .segment[aria-current] [aria-hidden] { color: white; }
+.shell-header nav .segment[aria-current]:is(:active, :focus-visible) { background: #ffffff0c; }
+@media (prefers-reduced-motion: no-preference) {
+  .segmented .segment, .shell-header nav .segment [aria-hidden] {
+    transition: color 200ms var(--pookie-ease), background-color 200ms var(--pookie-ease);
+  }
+}
+.nav-label {
+  line-height: 1;
+  text-box: trim-both cap alphabetic;
+}
+/* Center the visible glyphs inside the 18px Phosphor view boxes. */
+#nav-home [aria-hidden] { translate: 0 .25px; }
+#nav-download [aria-hidden] { translate: 0 .55px; }
+@media (max-width: 380px) {
+  .shell-header nav .segment { font-size: 12px; padding-inline: 5px; }
+}
+
+/* Pookie MaterialSelect uses a compact popup anchored to the control. */
+#language-options {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 220px;
+  max-height: min(320px, 100dvh - 92px);
+  padding: 8px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  border-radius: 16px;
+  background: #1e1e22;
+  box-shadow: inset 0 0 0 1px #ffffff12, 0 8px 28px #0006;
+  transform-origin: calc(100% - 32px) top;
+}
+#language-options[inert] {
+  visibility: hidden;
+  opacity: 0;
+  transform: scale(.94);
+  pointer-events: none;
+}
+#language-options button {
+  display: grid;
+  grid-template-columns: 22px 1fr 20px;
+  align-items: center;
+  text-align: left;
+  gap: 9px;
+  min-height: 48px;
+  padding-inline: 14px;
+  border-radius: 10px;
+}
+#language-options [aria-selected=true] { background: #313135; }
+#language-options button:is(:hover, :focus-visible) { background: var(--color-selected); }
+#language-options button:focus-visible { outline-offset: -2px; outline-width: 2px; }
+@media (prefers-reduced-motion: no-preference) {
+  #language-options {
+    transition: opacity 200ms cubic-bezier(.4, 0, .2, 1),
+      transform 200ms cubic-bezier(.4, 0, .2, 1), visibility 0s;
+  }
+  #language-options[inert] { transition-delay: 0s, 0s, 200ms; }
+  #language > span:last-child { transition: rotate 200ms var(--pookie-ease); }
+}
+
+/* Allow the download anchor to reach the header even in tall windows.
+   The footer and its top margin occupy at least 13rem. */
+#download { min-height: calc(100dvh - var(--anchor-inset) - 13rem); }
+.package-space {
+  --row-height: 4rem;
+  /* Keep the scroll range stable, including the release link and its margin. */
+  min-height: calc(var(--max-rows) * var(--row-height) + 2.75rem + 1rem);
+}
+.package-list { height: calc(var(--rows) * var(--row-height)); }
+.package-list a { min-height: var(--row-height); }
+
+#download .segment [aria-hidden] { translate: 0 -1px; }
+@media (prefers-reduced-motion: no-preference) {
+  .package-list { transition: height 320ms var(--pookie-ease); }
+  .package-list > div { animation: show-packages 220ms var(--pookie-ease); }
+}
+@keyframes show-packages {
+  from { opacity: 0; transform: translateY(4px); }
+}
